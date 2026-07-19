@@ -1,0 +1,648 @@
+{
+  "chain_layers": [], 
+  "body_joint_radii": {
+    "14174": 2.6, 
+    "11137": 3.0, 
+    "11359": 1.0, 
+    "13837": 3.0, 
+    "11248": 1.0, 
+    "14433": 1.0, 
+    "11174": 3.0, 
+    "14359": 2.6, 
+    "11100": 3.0, 
+    "12654": 1.0, 
+    "11322": 1.0, 
+    "14211": 1.25, 
+    "14396": 1.25, 
+    "12543": 1.0, 
+    "12617": 1.0, 
+    "12580": 1.25, 
+    "11285": 1.25, 
+    "11063": 3.0, 
+    "14248": 1.0
+  }, 
+  "body_colliders": [
+    {
+      "start_handle": 11063, 
+      "name": "Auto_Bip001_Pelvis_Bip001_Spine", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11100, 
+      "radius": 3.0, 
+      "end_name": "Bip001 Spine", 
+      "start_name": "Bip001 Pelvis", 
+      "end_radius": 3.0
+    }, 
+    {
+      "start_handle": 11100, 
+      "name": "Auto_Bip001_Spine_Bip001_Spine1", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11137, 
+      "radius": 3.0, 
+      "end_name": "Bip001 Spine1", 
+      "start_name": "Bip001 Spine", 
+      "end_radius": 3.0
+    }, 
+    {
+      "start_handle": 11100, 
+      "name": "Auto_Bip001_Spine_Bip001_L_Thigh", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14174, 
+      "radius": 2.8, 
+      "end_name": "Bip001 L Thigh", 
+      "start_name": "Bip001 Spine", 
+      "end_radius": 2.6
+    }, 
+    {
+      "start_handle": 11100, 
+      "name": "Auto_Bip001_Spine_Bip001_R_Thigh", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14359, 
+      "radius": 2.8, 
+      "end_name": "Bip001 R Thigh", 
+      "start_name": "Bip001 Spine", 
+      "end_radius": 2.6
+    }, 
+    {
+      "start_handle": 11137, 
+      "name": "Auto_Bip001_Spine1_Bip001_Spine2", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11174, 
+      "radius": 3.0, 
+      "end_name": "Bip001 Spine2", 
+      "start_name": "Bip001 Spine1", 
+      "end_radius": 3.0
+    }, 
+    {
+      "start_handle": 11248, 
+      "name": "Auto_Bip001_L_Clavicle_Bip001_L_UpperArm", 
+      "start_radius": 1.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11285, 
+      "radius": 1.125, 
+      "end_name": "Bip001 L UpperArm", 
+      "start_name": "Bip001 L Clavicle", 
+      "end_radius": 1.25
+    }, 
+    {
+      "start_handle": 11285, 
+      "name": "Auto_Bip001_L_UpperArm_Bip001_L_Forearm", 
+      "start_radius": 1.25, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11322, 
+      "radius": 1.125, 
+      "end_name": "Bip001 L Forearm", 
+      "start_name": "Bip001 L UpperArm", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 11322, 
+      "name": "Auto_Bip001_L_Forearm_Bip001_L_Hand", 
+      "start_radius": 1.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 11359, 
+      "radius": 1.0, 
+      "end_name": "Bip001 L Hand", 
+      "start_name": "Bip001 L Forearm", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 12543, 
+      "name": "Auto_Bip001_R_Clavicle_Bip001_R_UpperArm", 
+      "start_radius": 1.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 12580, 
+      "radius": 1.125, 
+      "end_name": "Bip001 R UpperArm", 
+      "start_name": "Bip001 R Clavicle", 
+      "end_radius": 1.25
+    }, 
+    {
+      "start_handle": 12580, 
+      "name": "Auto_Bip001_R_UpperArm_Bip001_R_Forearm", 
+      "start_radius": 1.25, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 12617, 
+      "radius": 1.125, 
+      "end_name": "Bip001 R Forearm", 
+      "start_name": "Bip001 R UpperArm", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 12617, 
+      "name": "Auto_Bip001_R_Forearm_Bip001_R_Hand", 
+      "start_radius": 1.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 12654, 
+      "radius": 1.0, 
+      "end_name": "Bip001 R Hand", 
+      "start_name": "Bip001 R Forearm", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 14174, 
+      "name": "Auto_Bip001_L_Thigh_Bip001_L_Calf", 
+      "start_radius": 2.6, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14211, 
+      "radius": 1.925, 
+      "end_name": "Bip001 L Calf", 
+      "start_name": "Bip001 L Thigh", 
+      "end_radius": 1.25
+    }, 
+    {
+      "start_handle": 14211, 
+      "name": "Auto_Bip001_L_Calf_Bip001_L_Foot", 
+      "start_radius": 1.25, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14248, 
+      "radius": 1.125, 
+      "end_name": "Bip001 L Foot", 
+      "start_name": "Bip001 L Calf", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 14359, 
+      "name": "Auto_Bip001_R_Thigh_Bip001_R_Calf", 
+      "start_radius": 2.6, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14396, 
+      "radius": 1.925, 
+      "end_name": "Bip001 R Calf", 
+      "start_name": "Bip001 R Thigh", 
+      "end_radius": 1.25
+    }, 
+    {
+      "start_handle": 14396, 
+      "name": "Auto_Bip001_R_Calf_Bip001_R_Foot", 
+      "start_radius": 1.25, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 14433, 
+      "radius": 1.125, 
+      "end_name": "Bip001 R Foot", 
+      "start_name": "Bip001 R Calf", 
+      "end_radius": 1.0
+    }, 
+    {
+      "start_handle": 11174, 
+      "name": "Auto_Bip001_Spine2_Bip001_Head", 
+      "start_radius": 3.0, 
+      "type": "capsule", 
+      "enabled": true, 
+      "end_handle": 13837, 
+      "radius": 3.0, 
+      "end_name": "Bip001 Head", 
+      "start_name": "Bip001 Spine2", 
+      "end_radius": 3.0
+    }
+  ], 
+  "global": {
+    "ribbon_collision_half_width": 2.0, 
+    "collision_max_push": 10.0, 
+    "ribbon_collision_thickness": 0.4, 
+    "collision_simple_ccd": true, 
+    "collision_velocity_preserve": 0.65, 
+    "collision_stiffness": 0.8, 
+    "ribbon_collision_samples": 3, 
+    "collision_iterations": 4, 
+    "ribbon_collision_axis": 2
+  }, 
+  "body_standalone_joints": [], 
+  "auto_body_presets": {
+    "qipao001": {
+      "joints": {
+        "Bip001 L Hand": {
+          "radius": 1.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 L UpperArm": {
+          "radius": 1.25, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R Hand": {
+          "radius": 1.0, 
+          "offset": [
+            -0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R Calf": {
+          "radius": 1.25, 
+          "offset": [
+            -0.5147705027445457, 
+            -2.4398942316539163e-07, 
+            -9.615168433327326e-08
+          ]
+        }, 
+        "Bip001 L Calf": {
+          "radius": 1.25, 
+          "offset": [
+            -0.6210172873676668, 
+            0.17236328833937184, 
+            1.6212077798977154e-07
+          ]
+        }, 
+        "Bip001 L Clavicle": {
+          "radius": 1.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 Spine": {
+          "radius": 3.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 Pelvis": {
+          "radius": 3.0, 
+          "offset": [
+            0.0, 
+            -0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R Forearm": {
+          "radius": 1.0, 
+          "offset": [
+            -0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R Thigh": {
+          "radius": 2.6, 
+          "offset": [
+            2.5375230855440023e-07, 
+            0.6310501533810406, 
+            -0.44650268736387166
+          ]
+        }, 
+        "Bip001 R Foot": {
+          "radius": 1.0, 
+          "offset": [
+            0.0, 
+            -0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 L Thigh": {
+          "radius": 2.6, 
+          "offset": [
+            -1.4797594589804897e-06, 
+            0.5771180616702943, 
+            0.5664063772329865
+          ]
+        }, 
+        "Bip001 Head": {
+          "radius": 3.0, 
+          "offset": [
+            0.0, 
+            -0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 L Forearm": {
+          "radius": 1.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R Clavicle": {
+          "radius": 1.0, 
+          "offset": [
+            -0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 L Foot": {
+          "radius": 1.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            -0.0
+          ]
+        }, 
+        "Bip001 Spine1": {
+          "radius": 3.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 Spine2": {
+          "radius": 3.0, 
+          "offset": [
+            0.0, 
+            0.0, 
+            0.0
+          ]
+        }, 
+        "Bip001 R UpperArm": {
+          "radius": 1.25, 
+          "offset": [
+            -0.0, 
+            0.0, 
+            0.0
+          ]
+        }
+      }, 
+      "colliders": [
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Pelvis_Bip001_Spine", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 3.0, 
+          "end_name": "Bip001 Spine", 
+          "start_name": "Bip001 Pelvis", 
+          "end_radius": 3.0
+        }, 
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Spine_Bip001_Spine1", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 3.0, 
+          "end_name": "Bip001 Spine1", 
+          "start_name": "Bip001 Spine", 
+          "end_radius": 3.0
+        }, 
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Spine_Bip001_L_Thigh", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 2.8, 
+          "end_name": "Bip001 L Thigh", 
+          "start_name": "Bip001 Spine", 
+          "end_radius": 2.6
+        }, 
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Spine_Bip001_R_Thigh", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 2.8, 
+          "end_name": "Bip001 R Thigh", 
+          "start_name": "Bip001 Spine", 
+          "end_radius": 2.6
+        }, 
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Spine1_Bip001_Spine2", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 3.0, 
+          "end_name": "Bip001 Spine2", 
+          "start_name": "Bip001 Spine1", 
+          "end_radius": 3.0
+        }, 
+        {
+          "start_radius": 1.0, 
+          "name": "Auto_Bip001_L_Clavicle_Bip001_L_UpperArm", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 L UpperArm", 
+          "start_name": "Bip001 L Clavicle", 
+          "end_radius": 1.25
+        }, 
+        {
+          "start_radius": 1.25, 
+          "name": "Auto_Bip001_L_UpperArm_Bip001_L_Forearm", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 L Forearm", 
+          "start_name": "Bip001 L UpperArm", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 1.0, 
+          "name": "Auto_Bip001_L_Forearm_Bip001_L_Hand", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.0, 
+          "end_name": "Bip001 L Hand", 
+          "start_name": "Bip001 L Forearm", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 1.0, 
+          "name": "Auto_Bip001_R_Clavicle_Bip001_R_UpperArm", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 R UpperArm", 
+          "start_name": "Bip001 R Clavicle", 
+          "end_radius": 1.25
+        }, 
+        {
+          "start_radius": 1.25, 
+          "name": "Auto_Bip001_R_UpperArm_Bip001_R_Forearm", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 R Forearm", 
+          "start_name": "Bip001 R UpperArm", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 1.0, 
+          "name": "Auto_Bip001_R_Forearm_Bip001_R_Hand", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.0, 
+          "end_name": "Bip001 R Hand", 
+          "start_name": "Bip001 R Forearm", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 2.6, 
+          "name": "Auto_Bip001_L_Thigh_Bip001_L_Calf", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.925, 
+          "end_name": "Bip001 L Calf", 
+          "start_name": "Bip001 L Thigh", 
+          "end_radius": 1.25
+        }, 
+        {
+          "start_radius": 1.25, 
+          "name": "Auto_Bip001_L_Calf_Bip001_L_Foot", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 L Foot", 
+          "start_name": "Bip001 L Calf", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 2.6, 
+          "name": "Auto_Bip001_R_Thigh_Bip001_R_Calf", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.925, 
+          "end_name": "Bip001 R Calf", 
+          "start_name": "Bip001 R Thigh", 
+          "end_radius": 1.25
+        }, 
+        {
+          "start_radius": 1.25, 
+          "name": "Auto_Bip001_R_Calf_Bip001_R_Foot", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 1.125, 
+          "end_name": "Bip001 R Foot", 
+          "start_name": "Bip001 R Calf", 
+          "end_radius": 1.0
+        }, 
+        {
+          "start_radius": 3.0, 
+          "name": "Auto_Bip001_Spine2_Bip001_Head", 
+          "type": "capsule", 
+          "enabled": true, 
+          "radius": 3.0, 
+          "end_name": "Bip001 Head", 
+          "start_name": "Bip001 Spine2", 
+          "end_radius": 3.0
+        }
+      ]
+    }
+  }, 
+  "version": 1, 
+  "body_joint_offsets": {
+    "14174": [
+      -1.4797594589804897e-06, 
+      0.5771180616702943, 
+      0.5664063772329865
+    ], 
+    "11137": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "11359": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "13837": [
+      0.0, 
+      -0.0, 
+      0.0
+    ], 
+    "11248": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "14433": [
+      0.0, 
+      -0.0, 
+      0.0
+    ], 
+    "11174": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "14359": [
+      2.5375230855440023e-07, 
+      0.6310501533810406, 
+      -0.44650268736387166
+    ], 
+    "11100": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "12654": [
+      -0.0, 
+      0.0, 
+      0.0
+    ], 
+    "11322": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "14211": [
+      -0.6210172873676668, 
+      0.17236328833937184, 
+      1.6212077798977154e-07
+    ], 
+    "14396": [
+      -0.5147705027445457, 
+      -2.4398942316539163e-07, 
+      -9.615168433327326e-08
+    ], 
+    "12543": [
+      -0.0, 
+      0.0, 
+      0.0
+    ], 
+    "12617": [
+      -0.0, 
+      0.0, 
+      0.0
+    ], 
+    "12580": [
+      -0.0, 
+      0.0, 
+      0.0
+    ], 
+    "11285": [
+      0.0, 
+      0.0, 
+      0.0
+    ], 
+    "11063": [
+      0.0, 
+      -0.0, 
+      0.0
+    ], 
+    "14248": [
+      0.0, 
+      0.0, 
+      -0.0
+    ]
+  }
+}
